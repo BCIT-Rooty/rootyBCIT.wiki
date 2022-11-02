@@ -14,7 +14,7 @@ Since freelancing and tutoring are done primarily online, this app is focused fo
 * Be able to showcase what your freelancing skills were used for in the other student's projects and add it to your resume
 
 ## Screenshots
-<img width="416" alt="Screen Shot 2022-11-01 at 4 57 23 PM" src="https://user-images.githubusercontent.com/91710569/199367211-838b1556-3315-4a5a-abf8-2f68272534d0.png">
+<img width="322" alt="Screen Shot 2022-11-01 at 4 57 23 PM" src="https://user-images.githubusercontent.com/91710569/199367211-838b1556-3315-4a5a-abf8-2f68272534d0.png">
 
 <img width="322" alt="Screenshot 2022-11-01 at 17 31 31" src="https://user-images.githubusercontent.com/91710569/199367159-ce0dee43-6a70-4a14-880c-60d0ffcdcdf9.png">
 
