@@ -14,7 +14,26 @@ Since freelancing and tutoring are done primarily online, this app is focused fo
 * Be able to showcase what your freelancing skills were used for in the other student's projects and add it to your resume
 
 ## Screenshots
+### HomePage
 <img width="322" alt="Screen Shot 2022-11-01 at 4 57 23 PM" src="https://user-images.githubusercontent.com/91710569/199367211-838b1556-3315-4a5a-abf8-2f68272534d0.png">
 
+***
+
+### Create Posts
 <img width="322" alt="Screenshot 2022-11-01 at 17 31 31" src="https://user-images.githubusercontent.com/91710569/199367159-ce0dee43-6a70-4a14-880c-60d0ffcdcdf9.png">
 
+***
+
+### Post Categories Search
+<img width="321" alt="Screenshot 2022-11-14 at 14 14 05" src="https://user-images.githubusercontent.com/91710569/201779384-42170de4-a09f-4066-b2b3-0f892d0f19f1.png">
+
+<img width="310" alt="Screenshot 2022-11-14 at 14 11 16" src="https://user-images.githubusercontent.com/91710569/201778931-4932e21f-0e88-491e-a2c9-640f609f9807.png">
+
+<img width="326" alt="Screenshot 2022-11-14 at 13 58 35" src="https://user-images.githubusercontent.com/91710569/201778921-25acbbac-f088-40f7-9de8-9d4c72f057cd.png">
+
+<img width="323" alt="Screenshot 2022-11-14 at 13 58 48" src="https://user-images.githubusercontent.com/91710569/201778926-78507e2d-d8f5-48f6-8a3c-26fcde9e50a3.png">
+
+***
+
+### Profile
+<img width="327" alt="Screenshot 2022-11-14 at 13 52 26" src="https://user-images.githubusercontent.com/91710569/201778912-913ed56e-84b2-4544-95db-9582e6d43945.png">
